@@ -34,7 +34,10 @@ Keyin xizmatni **Restart** qiling. `BASE_URL` ni o'zgartirsangiz, qayta deploy q
 
 ## 2-yo'l. VPS / Oracle Cloud Always Free (doimiy, arzon yoki tekin)
 
-Docker o'rnatilgan har qanday Linux serverda ishlaydi (Oracle Always Free, Uzbek VPS va h.k.).
+Oracle Always Free uchun qadam-baqadam qo'llanma: **[deploy/oracle-README.md](deploy/oracle-README.md)**
+(tayyor skript: `deploy/oracle-setup.sh` — Node 24, Caddy HTTPS, systemd, firewall).
+
+Docker o'rnatilgan har qanday Linux serverda ham ishlaydi (Uzbek VPS va h.k.).
 
 ```bash
 # serverda:
