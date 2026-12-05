@@ -197,3 +197,6 @@ Savdogar AI bilan mahsulot qo'shayotganda AI rasm haqida so'raydi: o'zi yuklaydi
 - **Sotib olish so'rovi:** xabardagi «🛒 Sotib olish» tugmasini faqat mahsulot egasi bosa oladi. Bot ketma-ket so'raydi: (1) ta'minotchi savdogarning Telegram username'i ("unga xabar jo'nataman"), (2) nechta dona, (3) savdogarning o'z username'i (tugma bilan tasdiqlanadi yoki qo'lda yoziladi). Keyin ta'minotchiga xabar boradi: qaysi savdogar (do'kon nomi), nechta mahsulot olmoqchi va "Gaplashish uchun" uning username'i, `@username ga yozish` tugmasi bilan.
 - Ta'minotchi botga hali /start bosmagan bo'lsa, so'rov bazada (`restock_requests`) saqlanadi va u /start bosishi bilan yetkaziladi (7 kun). Savdogarga buni bot aytadi.
 - Jarayon xotirada (30 daqiqa); `/cancel` yoki ✖ tugmasi bilan bekor qilinadi.
+#   s a v d o _ s a y t  
+ #   s a v d o _ s a y t  
+ 
