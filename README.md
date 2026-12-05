@@ -1,18 +1,23 @@
 # Texnoqurilma: onlayn do'kon
 
-Paketsiz Node.js 22 + SQLite. `npm install` kerak emas.
+Node.js 24 + SQLite (`node:sqlite`). Tashqi paketlar yo'q — `npm install` kerak emas.
 
 ## Ishga tushirish
 ```bash
 node -v                       # 22.5 yoki yuqori bo'lishi kerak
 cp .env.example .env          # kerak bo'lsa to'ldiring
 node server.js                # http://localhost:3000
-node --disable-warning=ExperimentalWarning --test   # 90 ta avtomatik test
+node --disable-warning=ExperimentalWarning --test   # 91 ta avtomatik test
 ```
 - Do'kon: `/`, admin panel: `/admin`.
 - Birinchi ishga tushirishda admin yaratiladi. `ADMIN_PASSWORD` bermasangiz, parol konsolda **bir marta** chiqadi.
 - Parolni almashtirish: `npm run create-admin -- email@misol.uz YangiParol123`.
 - Demo mahsulotlarni admin paneldan o'chiring (yoki `SEED_DEMO=0` bilan toza boshlang).
+
+## Internetga chiqarish
+GitHub faqat kodni saqlaydi; Node.js serverini ishga tushirmaydi. Doimiy havola uchun
+Docker/Render/VPS kerak. To'liq qo'llanma: [DEPLOY.md](DEPLOY.md) (`Dockerfile`,
+`docker-compose.yml`, `render.yaml` tayyor).
 
 ## Rasmlar
 - Admin panel > Mahsulotlar > Tahrirlash > Rasm. PNG, JPG, WEBP, 4 MB gacha.

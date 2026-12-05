@@ -11,9 +11,7 @@
     "test": "node --disable-warning=ExperimentalWarning --test",
     "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
     "backup": "node --disable-warning=ExperimentalWarning scripts/backup-db.js",
-    "fetch-images": "node --disable-warning=ExperimentalWarning scripts/fetch-product-images.js"
-  },
-  "dependencies": {
-    "better-sqlite3": "^13.2.0"
+    "fetch-images": "node --disable-warning=ExperimentalWarning scripts/fetch-product-images.js",
+    "pack-data": "node --disable-warning=ExperimentalWarning scripts/pack-data.js"
   }
 }
