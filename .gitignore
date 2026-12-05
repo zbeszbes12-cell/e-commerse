@@ -1,0 +1,21 @@
+# Maxfiy sozlamalar
+.env
+.env.*
+!.env.example
+
+# Ma'lumotlar bazasi va yuklangan fayllar
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Bog'liqliklar va vaqtinchalik fayllar
+node_modules/
+backups/
+*.log
+shots/
+.DS_Store
+Thumbs.db
